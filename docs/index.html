@@ -6,18 +6,33 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Matheus Soldesi — Portfólio</title>
     <meta name="description" content="Portfólio profissional com projetos, habilidades e contato." />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
     <link rel="stylesheet" href="style.css" />
+
+    <style>
+        .project-category {
+            grid-column: 1 / -1;
+            margin: 18px 0 0;
+            color: var(--primary);
+        }
+
+        .project[role="button"] {
+            cursor: pointer;
+        }
+
+        .project[role="button"]:focus-visible {
+            outline: 2px solid var(--primary);
+            outline-offset: 4px;
+        }
+    </style>
 </head>
 
 <body>
+
     <div class="announce-bar">
         <div class="container announce-inner">
             <p>Disponível para estágio em desenvolvimento Front-end — vamos conversar.</p>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
-                class="announce-arrow">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="announce-arrow">
                 <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                     stroke-linejoin="round" />
             </svg>
@@ -33,6 +48,7 @@
             <nav class="links" id="nav-links" aria-label="Seções do site">
                 <a href="#sobre">Sobre</a>
                 <a href="#projetos">Projetos</a>
+                <a href="#formacao">Formação</a>
                 <a href="#habilidades">Habilidades</a>
                 <a href="#contato">Contato</a>
             </nav>
@@ -46,35 +62,51 @@
     </header>
 
     <main id="topo" class="container-main">
+
+        <!-- APRESENTAÇÃO -->
         <section class="hero" aria-label="Introdução">
             <div class="hero-banner"></div>
+
             <div class="hero-row">
                 <div class="hero-avatar">
                     <img src="./img/eu2.jpg" alt="Foto do Matheus" />
                 </div>
+
                 <div class="hero-info">
                     <h1>Matheus Soldesi</h1>
                     <p class="hero-role">Designer & Desenvolvedor Front-end</p>
                     <p class="hero-location">Jacareí, São Paulo — Brasil</p>
                 </div>
+
                 <div class="hero-actions-col">
                     <div class="social-row">
+
                         <a href="https://github.com/Soldesi" target="_blank" rel="noopener" class="social-icon"
                             aria-label="Github">
-                            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg" alt=""
-                                width="18" height="18" />
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.77 2.18 3.3 1.55.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.03.75 2.08V22c0 .29.2.64.77.53A11.1 11.1 0 0 0 12 .9Z" />
+                            </svg>
                         </a>
+
                         <a href="https://www.linkedin.com/in/matheus-soldesi-790122372/" target="_blank" rel="noopener"
                             class="social-icon" aria-label="LinkedIn">
-                            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt=""
-                                width="18" height="18" />
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.7H4.96V9.13h2.97v9.57ZM6.45 7.82a1.72 1.72 0 1 1 0-3.44 1.72 1.72 0 0 1 0 3.44Zm12.25 10.88h-2.97v-4.66c0-1.11-.02-2.54-1.55-2.54-1.55 0-1.79 1.21-1.79 2.46v4.74H9.42V9.13h2.85v1.31h.04c.4-.75 1.37-1.55 2.82-1.55 3.02 0 3.58 1.99 3.58 4.58v5.23Z" />
+                            </svg>
                         </a>
+
                         <a href="https://www.instagram.com/matheussoldesi/" target="_blank" rel="noopener"
                             class="social-icon" aria-label="Instagram">
-                            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt=""
-                                width="18" height="18" />
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.25-3.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5Z" />
+                            </svg>
                         </a>
+
                     </div>
+
                     <a class="btn-cta" href="#contato">Fale comigo</a>
                 </div>
             </div>
@@ -82,29 +114,47 @@
 
         <div class="divider"></div>
 
+        <!-- SOBRE -->
         <section id="sobre" class="section">
             <div class="section-head">
                 <p class="eyebrow">Sobre</p>
                 <h2>Sobre mim</h2>
             </div>
+
             <div class="skill card">
-                <p>Sou estudante de Desenvolvimento de Software Multiplataforma na FATEC Jacareí, com grande interesse
-                    em tecnologia, inovação e no desenvolvimento de soluções que tragam impacto positivo para a vida das
-                    pessoas. Tenho buscado constantemente aprimorar meus conhecimentos em programação, design de
-                    interfaces e boas práticas de desenvolvimento de software, unindo teoria e prática para criar
-                    aplicações funcionais e intuitivas.
+                <p>
+                    Sou estudante de Desenvolvimento de Software Multiplataforma
+                    na FATEC Jacareí, com grande interesse em tecnologia,
+                    inovação e no desenvolvimento de soluções que tragam
+                    impacto positivo para a vida das pessoas. Tenho buscado
+                    constantemente aprimorar meus conhecimentos em programação,
+                    design de interfaces e boas práticas de desenvolvimento de
+                    software, unindo teoria e prática para criar aplicações
+                    funcionais e intuitivas.
                 </p>
-                <p>Atualmente, procuro uma oportunidade de estágio que me permita aplicar minhas habilidades em um
-                    ambiente real de trabalho, contribuindo com a equipe e aprendendo com os desafios do dia a dia.
-                    Tenho inglês intermediário, o que me possibilita acompanhar conteúdos técnicos, documentações e me
-                    comunicar em situações relacionadas à área.</p>
-                <p>Sou uma pessoa proativa, comunicativa e adaptável, com facilidade para trabalhar em equipe e
-                    disposição para aprender novas tecnologias. Acredito que colaboração, dedicação e aprendizado
-                    contínuo são essenciais para o crescimento profissional e para o sucesso de qualquer projeto.</p>
+
+                <p>
+                    Atualmente, procuro uma oportunidade de estágio que me
+                    permita aplicar minhas habilidades em um ambiente real de
+                    trabalho, contribuindo com a equipe e aprendendo com os
+                    desafios do dia a dia. Tenho inglês intermediário, o que me
+                    possibilita acompanhar conteúdos técnicos, documentações e
+                    me comunicar em situações relacionadas à área.
+                </p>
+
+                <p>
+                    Sou uma pessoa proativa, comunicativa e adaptável, com
+                    facilidade para trabalhar em equipe e disposição para
+                    aprender novas tecnologias. Acredito que colaboração,
+                    dedicação e aprendizado contínuo são essenciais para o
+                    crescimento profissional e para o sucesso de qualquer
+                    projeto.
+                </p>
             </div>
 
             <div class="badges-block">
                 <p class="badges-label">Tecnologias</p>
+
                 <div class="badges-row">
                     <span class="badge">HTML</span>
                     <span class="badge">CSS</span>
@@ -114,11 +164,39 @@
                     <span class="badge">Node.js</span>
                     <span class="badge">SQL</span>
                     <span class="badge">MongoDB</span>
+                    <span class="badge">Flutter</span>
+                    <span class="badge">Dart</span>
+                    <span class="badge">IoT</span>
                 </div>
             </div>
         </section>
 
         <div class="divider"></div>
+
+        <!-- FORMAÇÃO -->
+        <section class="section" id="formacao">
+            <h2>Formação acadêmica</h2>
+
+            <div class="education-list">
+                <div class="education-item">
+                    <h3>Tecnólogo em Desenvolvimento de Software Multiplataforma</h3>
+                    <p class="institution">FATEC Jacareí – Jacareí/SP</p>
+                    <p class="education-period">
+                        Início: Fev/2025 | Previsão de conclusão: Dez/2027
+                    </p>
+                </div>
+
+                <div class="education-item">
+                    <h3>Ensino Médio</h3>
+                    <p class="institution">Instituto Educacional Caminhar – INEC – Jacareí/SP</p>
+                    <p class="education-period">Conclusão: 2024</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- PROJETOS -->
 
         <section id="projetos" class="section">
             <div class="section-head">
@@ -126,235 +204,486 @@
                 <h2>Projetos em destaque</h2>
             </div>
 
+            <!-- PROJETOS ACADÊMICOS -->
+            <h3 class="project-category">Projetos acadêmicos</h3>
+
             <div class="projects-grid projects">
+
+                <!-- ABP 1 -->
                 <article class="project" onclick="openModal('modal-abp')">
-                    <div class="project-thumb"><img src="./img/ABP-capa.png" alt="Projeto ABP" /></div>
+                    <div class="project-thumb">
+                        <img src="./img/ABP-capa.png" alt="Projeto ABP 1" />
+                    </div>
                     <div class="project-body">
-                        <h3>Projeto da Faculdade (ABP)</h3>
+                        <h3>Sistema de Consulta de Horários (ABP 1)</h3>
                         <p>Sistema para consulta de horários das aulas da FATEC Jacareí.</p>
                         <div class="chips">
-                            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>SQL</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>SQL</span>
                         </div>
                     </div>
                 </article>
 
-                <article class="project" onclick="openModal('modal-Hollow')">
-                    <div class="project-thumb"><img src="./img/HK-capa.png" alt="Guia Hollow Knight" /></div>
-                    <div class="project-body">
-                        <h3>Guia Hollow Knight</h3>
-                        <p>Um site completo com informações, mapas e segredos de Hallownest, feito para ajudar jogadores
-                            a explorarem o mundo de Hollow Knight.</p>
-                        <div class="chips">
-                            <span>React</span><span>TypeScript</span>
-                        </div>
-
-                    </div>
-                </article>
-
+                <!-- ABP 2 -->
                 <article class="project" onclick="openModal('modal-abp2')">
-                    <div class="project-thumb"><img src="./img/ABP2-capa.png" alt="Devflow Analytics — capa" /></div>
+                    <div class="project-thumb">
+                        <img src="./img/ABP2-capa.png" alt="Devflow Analytics" />
+                    </div>
                     <div class="project-body">
                         <h3>Devflow Analytics (ABP 2)</h3>
-                        <p>Plataforma para centralizar, visualizar e disponibilizar dados limnológicos e meteorológicos
-                            dos projetos sobre o Balanço de Carbono nos reservatórios de Furnas.</p>
+                        <p>
+                            Plataforma para centralizar, visualizar e disponibilizar
+                            dados limnológicos e meteorológicos dos projetos sobre
+                            o Balanço de Carbono nos reservatórios de Furnas.
+                        </p>
                         <div class="chips">
-                            <span>React</span><span>TypeScript</span><span>Docker</span>
+                            <span>React</span>
+                            <span>TypeScript</span>
+                            <span>Docker</span>
                         </div>
                     </div>
                 </article>
 
-
-                <article class="project hidden-project" onclick="openModal('modal-extra-3')">
-                    <div class="project-thumb"><img src="./img/ABP3-capa.jpeg" alt="Devflow CRM" /></div>
+                <!-- ABP 3 -->
+                <article class="project" onclick="openModal('modal-extra-3')">
+                    <div class="project-thumb">
+                        <img src="./img/ABP3-capa.jpeg" alt="Devflow CRM" />
+                    </div>
                     <div class="project-body">
                         <h3>Devflow CRM (ABP 3)</h3>
-                        <p>Plataforma web de gestão de leads e análise de desempenho comercial, desenvolvida para o
-                            cliente 1000 Valle Multimarcas.</p>
+                        <p>
+                            Plataforma web de gestão de leads e análise de
+                            desempenho comercial, desenvolvida para o cliente
+                            1000 Valle Multimarcas.
+                        </p>
                         <div class="chips">
-                            <span>React</span><span>TypeScript</span><span>Docker</span><span>SQL</span>
+                            <span>React</span>
+                            <span>TypeScript</span>
+                            <span>Docker</span>
+                            <span>SQL</span>
                         </div>
-
                     </div>
                 </article>
 
-
-                <article class="project hidden-project" onclick="openModal('modal-extra-2')">
-                    <div class="project-thumb"><img src="./img/Maquinario-capa.jpeg" alt="MAQUINÁRIO" /></div>
+                <!-- ABP 4 - OCULTO -->
+                <article class="project hidden-project" onclick="openModal('modal-extra-4')">
+                    <div class="project-thumb">
+                        <img src="./img/ABP4-capa.jpeg" alt="Smart Access" />
+                    </div>
                     <div class="project-body">
-                        <h3>MAQUINÁRIO</h3>
-                        <p>Um hub de minijogos com desafios variados, desde replicar padrões em um cubo até
-                            organizar uma casa contra o tempo, feito para testar reflexos e atenção do jogador.</p>
+                        <h3>Smart Access (ABP 4)</h3>
+                        <p>
+                            Sistema integrado de controle de acesso utilizando IoT,
+                            autenticação por QR Code e NFC, aplicativo mobile e
+                            gerenciamento de permissões.
+                        </p>
                         <div class="chips">
-                            <span>React</span><span>TypeScript</span>
+                            <span>Flutter</span>
+                            <span>Node.js</span>
+                            <span>TypeScript</span>
+                            <span>ESP32</span>
+                            <span>MQTT</span>
                         </div>
-
                     </div>
                 </article>
+
+                <!-- PRÓXIMAS ABPs: ADICIONE AQUI COM hidden-project -->
 
             </div>
 
-            <div class="projects-actions" style="text-align:center;margin-top:24px;">
-                <a id="loadMoreProjects" class="btn-projeto" href="#projetos" role="button" aria-expanded="false">
+            <!-- PROJETOS PESSOAIS -->
+            <h3 class="project-category">Projetos pessoais</h3>
+
+            <div class="projects-grid projects">
+
+                <!-- HOLLOW KNIGHT -->
+                <article class="project" onclick="openModal('modal-Hollow')">
+                    <div class="project-thumb">
+                        <img src="./img/HK-capa.png" alt="Guia Hollow Knight" />
+                    </div>
+                    <div class="project-body">
+                        <h3>Guia Hollow Knight</h3>
+                        <p>
+                            Site completo com informações, mapas e segredos de
+                            Hallownest, feito para ajudar jogadores a explorarem
+                            o mundo de Hollow Knight.
+                        </p>
+                        <div class="chips">
+                            <span>React</span>
+                            <span>TypeScript</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- MAQUINÁRIO -->
+                <article class="project" onclick="openModal('modal-extra-2')">
+                    <div class="project-thumb">
+                        <img src="./img/Maquinario-capa.jpeg" alt="MAQUINÁRIO" />
+                    </div>
+                    <div class="project-body">
+                        <h3>MAQUINÁRIO</h3>
+                        <p>
+                            Hub de minijogos com desafios variados, desde replicar
+                            padrões em um cubo até organizar uma casa contra o tempo,
+                            testando reflexos e atenção.
+                        </p>
+                        <div class="chips">
+                            <span>React</span>
+                            <span>TypeScript</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PRÓXIMOS PROJETOS PESSOAIS: ADICIONE AQUI COM hidden-project -->
+
+            </div>
+
+            <!-- BOTÃO VER MAIS -->
+            <div class="projects-actions">
+                <button id="loadMoreProjects" class="btn-projeto" type="button" aria-expanded="false">
                     Ver mais projetos
-                </a>
+                </button>
             </div>
 
         </section>
 
+
         <div class="divider"></div>
 
+        <!-- MODAL ABP 1 -->
         <div id="modal-abp" class="modal" aria-hidden="true">
             <div class="modal-content">
+
                 <span class="close" onclick="closeModal('modal-abp')">&times;</span>
-                <h2>Projeto da Faculdade (ABP)</h2>
+
+                <h2>Sistema de Consulta de Horários (ABP 1)</h2>
                 <img src="./img/Projeto ABP.png" alt="Projeto ABP" />
+
                 <h3>Sobre o projeto</h3>
-                <p>A cada semestre, as coordenações de curso, juntamente com a secretaria acadêmica, montam os horários
-                    de aula e alocam as aulas nos ambientes da faculdade, como salas de aula e laboratórios.
-                    Normalmente, são divulgados os horários de aula para a comunidade acadêmica por meio dos murais da
-                    faculdade e e-mail. No entanto, a cada alteração no horário de professores, disciplinas ou
-                    ambientes, é necessário refazer os informes impressos. A partir dessa problemática, surgiu a
-                    necessidade de um sistema para a consulta dos horários das aulas por curso, ambiente, turno (diurno
-                    e noturno) e turma.</p>
-                <p>No desenvolvimento do sistema de consulta de horários, atuei principalmente como desenvolvedor
-                    front-end, sendo responsável pela criação e estilização das páginas dos cursos, garantindo uma
-                    interface clara e organizada para os usuários. Além disso, desenvolvi o botão e o script para a
-                    funcionalidade de download em PDF, possibilitando que os alunos e professores salvem os horários de
-                    forma prática.</p>
-                <p>Também contribuí para a correção de problemas de CSS, melhorando o layout e a experiência visual do
-                    sistema. Trabalhei ainda na parte de responsividade do site (media queries), adaptando as páginas
-                    para que funcionassem corretamente em diferentes dispositivos e tamanhos de tela. Dessa forma,
-                    minhas principais atividades estiveram focadas em tornar a aplicação mais acessível, funcional e
-                    intuitiva para a comunidade acadêmica.</p>
+
+                <p>
+                    A cada semestre, as coordenações de curso, juntamente com a
+                    secretaria acadêmica, montam os horários de aula e alocam as
+                    aulas nos ambientes da faculdade, como salas de aula e
+                    laboratórios. Normalmente, são divulgados os horários de aula
+                    para a comunidade acadêmica por meio dos murais da faculdade
+                    e e-mail. No entanto, a cada alteração no horário de
+                    professores, disciplinas ou ambientes, é necessário refazer
+                    os informes impressos. A partir dessa problemática, surgiu
+                    a necessidade de um sistema para a consulta dos horários
+                    das aulas por curso, ambiente, turno (diurno e noturno) e turma.
+                </p>
+
+                <p>
+                    No desenvolvimento do sistema de consulta de horários, atuei
+                    principalmente como desenvolvedor front-end, sendo responsável
+                    pela criação e estilização das páginas dos cursos, garantindo
+                    uma interface clara e organizada para os usuários. Além disso,
+                    desenvolvi o botão e o script para a funcionalidade de download
+                    em PDF, possibilitando que os alunos e professores salvem os
+                    horários de forma prática.
+                </p>
+
+                <p>
+                    Também contribuí para a correção de problemas de CSS,
+                    melhorando o layout e a experiência visual do sistema.
+                    Trabalhei ainda na parte de responsividade do site
+                    (media queries), adaptando as páginas para que funcionassem
+                    corretamente em diferentes dispositivos e tamanhos de tela.
+                    Dessa forma, minhas principais atividades estiveram focadas
+                    em tornar a aplicação mais acessível, funcional e intuitiva
+                    para a comunidade acadêmica.
+                </p>
+
                 <div class="chips">
-                    <span>HTML</span><span>CSS</span><span>JavaScript</span><span>SQL</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>SQL</span>
+
+                    <a href="https://github.com/prjDevflow/prj_1sem_client" target="_blank" rel="noopener"
+                        class="btn-site">
+                        Acessar Repositório
+                    </a>
                 </div>
             </div>
         </div>
 
+        <!-- MODAL HOLLOW KNIGHT -->
         <div id="modal-Hollow" class="modal" aria-hidden="true">
             <div class="modal-content">
+
                 <span class="close" onclick="closeModal('modal-Hollow')">&times;</span>
+
                 <h2>Guia Hollow Knight</h2>
                 <img src="./img/Guia.png" alt="Guia Hollow Knight" />
+
                 <h3>Sobre o projeto</h3>
-                <p>O Guia Hollow Knight é um portal completo dedicado a todos os aventureiros de Hallownest! Criado para
-                    ajudar jogadores iniciantes e veteranos, o site reúne informações detalhadas sobre chefes, áreas,
-                    habilidades, amuletos e segredos escondidos pelo vasto mundo subterrâneo do jogo.</p>
-                <p>Com um visual inspirado no estilo artístico da Team Cherry, o guia oferece uma experiência imersiva e
-                    organizada — cada seção foi cuidadosamente projetada para facilitar a navegação e tornar a
-                    exploração mais intuitiva. Você pode descobrir rotas de progressão, estratégias de combate e até
-                    curiosidades sobre a história do Cavaleiro e dos outros personagens marcantes.</p>
-                <p>Mais do que um simples guia, este projeto é uma homenagem ao universo de Hollow Knight: um espaço
-                    para aprender, explorar e se apaixonar ainda mais por Hallownest!</p>
+
+                <p>
+                    O Guia Hollow Knight é um portal completo dedicado a todos
+                    os aventureiros de Hallownest! Criado para ajudar jogadores
+                    iniciantes e veteranos, o site reúne informações detalhadas
+                    sobre chefes, áreas, habilidades, amuletos e segredos
+                    escondidos pelo vasto mundo subterrâneo do jogo.
+                </p>
+
+                <p>
+                    Com um visual inspirado no estilo artístico da Team Cherry,
+                    o guia oferece uma experiência imersiva e organizada — cada
+                    seção foi cuidadosamente projetada para facilitar a navegação
+                    e tornar a exploração mais intuitiva. Você pode descobrir
+                    rotas de progressão, estratégias de combate e até curiosidades
+                    sobre a história do Cavaleiro e dos outros personagens marcantes.
+                </p>
+
+                <p>
+                    Mais do que um simples guia, este projeto é uma homenagem ao
+                    universo de Hollow Knight: um espaço para aprender, explorar
+                    e se apaixonar ainda mais por Hallownest!
+                </p>
+
                 <div class="chips">
-                    <span>React</span><span>TypeScript</span>
-                    <a href="https://soldesi.github.io/Hollow-Knight-Guia/" target="_blank" class="btn-site">Acessar
-                        Site</a>
+                    <span>React</span>
+                    <span>TypeScript</span>
+
+                    <a href="https://soldesi.github.io/Hollow-Knight-Guia/" target="_blank" rel="noopener"
+                        class="btn-site">
+                        Acessar Site
+                    </a>
                 </div>
-                </span>
             </div>
         </div>
 
+        <!-- MODAL ABP 2 -->
         <div id="modal-abp2" class="modal" aria-hidden="true">
             <div class="modal-content">
+
                 <span class="close" onclick="closeModal('modal-abp2')">&times;</span>
+
                 <h2>Devflow Analytics (ABP 2)</h2>
                 <img src="./img/Projeto ABP2.png" alt="Devflow Analytics" />
+
                 <h3>Sobre o projeto</h3>
-                <p>O Devflow Analytics é uma plataforma desenvolvida para centralizar, visualizar e disponibilizar dados
-                    limnológicos e meteorológicos coletados nos projetos de pesquisa sobre o Balanço de Carbono nos
-                    reservatórios da Furnas Centrais Elétricas S.A., em cooperação com INPE, UFRJ, UFJF e IIE.</p>
-                <p>A plataforma integra duas fontes principais de dados: campanhas de campo, com parâmetros limnológicos
-                    coletados manualmente em pontos de amostragem, e o Monitoramento SIMA, que fornece séries temporais
-                    automatizadas pelo Sistema Integrado de Monitoração Ambiental do INPE. Com essas fontes reunidas,
-                    pesquisadores e técnicos podem filtrar, comparar e exportar conjuntos de dados de forma prática.</p>
-                <p>No desenvolvimento, atuei principalmente como desenvolvedor front-end, responsável pela criação e
-                    estilização da interface — incluindo o painel interativo para filtragem por instituição,
-                    reservatório e período, tabelas dinâmicas para consulta de dados brutos, a funcionalidade de
-                    exportação CSV e o mapa interativo com os pontos de coleta.</p>
+
+                <p>
+                    O Devflow Analytics é uma plataforma desenvolvida para
+                    centralizar, visualizar e disponibilizar dados limnológicos
+                    e meteorológicos coletados nos projetos de pesquisa sobre
+                    o Balanço de Carbono nos reservatórios da Furnas Centrais
+                    Elétricas S.A., em cooperação com INPE, UFRJ, UFJF e IIE.
+                </p>
+
+                <p>
+                    A plataforma integra duas fontes principais de dados:
+                    campanhas de campo, com parâmetros limnológicos coletados
+                    manualmente em pontos de amostragem, e o Monitoramento SIMA,
+                    que fornece séries temporais automatizadas pelo Sistema
+                    Integrado de Monitoração Ambiental do INPE. Com essas fontes
+                    reunidas, pesquisadores e técnicos podem filtrar, comparar
+                    e exportar conjuntos de dados de forma prática.
+                </p>
+
+                <p>
+                    No desenvolvimento, atuei principalmente como desenvolvedor
+                    front-end, responsável pela criação e estilização da
+                    interface — incluindo o painel interativo para filtragem
+                    por instituição, reservatório e período, tabelas dinâmicas
+                    para consulta de dados brutos, a funcionalidade de exportação
+                    CSV e o mapa interativo com os pontos de coleta.
+                </p>
+
                 <div class="chips">
-                    <span>React</span><span>TypeScript</span><span>Docker</span>
+                    <span>React</span>
+                    <span>TypeScript</span>
+                    <span>Docker</span>
+
+                    <a href="https://github.com/prjDevflow/prj_2dsm" target="_blank" rel="noopener" class="btn-site">
+                        Acessar Repositório
+                    </a>
                 </div>
             </div>
         </div>
 
+        <!-- MODAL MAQUINÁRIO -->
         <div id="modal-extra-2" class="modal" aria-hidden="true">
             <div class="modal-content">
+
                 <span class="close" onclick="closeModal('modal-extra-2')">&times;</span>
+
                 <h2>MAQUINÁRIO</h2>
                 <img src="./img/Maquinario.jpeg" alt="MAQUINÁRIO" />
+
                 <h3>Sobre o projeto</h3>
-                <p>MAQUINÁRIO é um hub de minijogos reunindo desafios rápidos e variados: em RÉPLICA você precisa
-                    memorizar e reproduzir um padrão de blocos em um cubo; em Pegue a Galinha, reflexos são testados
-                    ao identificar a galinha certa em meio à correria; em Faxina Frenética, a missão é organizar
-                    objetos no lugar certo contra o relógio; em Pizza Perfeita, a ordem dos ingredientes precisa ser
-                    seguida à risca; e em Estoure o Balão, é preciso estourar apenas os balões da cor indicada em
-                    meio a uma tela cheia de cores.</p>
-                <p>Desenvolvido em React, o projeto foi pensado para crescer com o tempo, recebendo novos jogos e
-                    desafios ao hub conforme são criados.</p>
+
+                <p>
+                    MAQUINÁRIO é um hub de minijogos reunindo desafios rápidos
+                    e variados: em RÉPLICA você precisa memorizar e reproduzir
+                    um padrão de blocos em um cubo; em Pegue a Galinha, reflexos
+                    são testados ao identificar a galinha certa em meio à
+                    correria; em Faxina Frenética, a missão é organizar objetos
+                    no lugar certo contra o relógio; em Pizza Perfeita, a ordem
+                    dos ingredientes precisa ser seguida à risca; e em Estoure
+                    o Balão, é preciso estourar apenas os balões da cor indicada
+                    em meio a uma tela cheia de cores.
+                </p>
+
+                <p>
+                    Desenvolvido em React, o projeto foi pensado para crescer
+                    com o tempo, recebendo novos jogos e desafios ao hub
+                    conforme são criados.
+                </p>
+
                 <div class="chips">
-                    <span>React</span><span>TypeScript</span>
-                    <a href="#" target="_blank" class="btn-site">Acessar
-                        Site</a>
+                    <span>React</span>
+                    <span>TypeScript</span>
+
+                    <a href="https://maquinario-3jnbv4sbi-soldesi.vercel.app/" target="_blank" rel="noopener"
+                        class="btn-site">
+                        Acessar Site
+                    </a>
                 </div>
             </div>
         </div>
 
+        <!-- MODAL ABP 3 -->
         <div id="modal-extra-3" class="modal" aria-hidden="true">
             <div class="modal-content">
+
                 <span class="close" onclick="closeModal('modal-extra-3')">&times;</span>
+
                 <h2>Devflow CRM (ABP 3)</h2>
                 <img src="./img/ABP3-capa.jpeg" alt="Devflow CRM" />
+
                 <h3>Sobre o projeto</h3>
-                <p>O Devflow CRM é uma plataforma web de gestão de leads e análise de desempenho comercial,
-                    desenvolvida pela equipe DevFlow em parceria com o cliente 1000 Valle Multimarcas, uma
-                    concessionária de veículos.</p>
-                <p>Neste projeto, atuei como Product Owner, cuidando de toda a parte burocrática do desenvolvimento:
-                    não codei nada, mas fui responsável pela elaboração das user stories, casos de uso, diagramas e
-                    demais artefatos que normalmente cabem a um P.O., garantindo alinhamento entre as necessidades do
-                    cliente e o que a equipe de desenvolvimento entregava.</p>
+
+                <p>
+                    O Devflow CRM é uma plataforma web de gestão de leads e
+                    análise de desempenho comercial, desenvolvida pela equipe
+                    DevFlow em parceria com o cliente 1000 Valle Multimarcas,
+                    uma concessionária de veículos.
+                </p>
+
+                <p>
+                    Neste projeto, atuei como Product Owner, cuidando de toda
+                    a parte burocrática do desenvolvimento: não participei
+                    diretamente da programação, mas fui responsável pela
+                    elaboração das user stories, casos de uso, diagramas e
+                    demais artefatos que normalmente cabem a um P.O., garantindo
+                    alinhamento entre as necessidades do cliente e o que a
+                    equipe de desenvolvimento entregava.
+                </p>
+
                 <div class="chips">
-                    <span>React</span><span>TypeScript</span>
+                    <span>React</span>
+                    <span>TypeScript</span>
+
+                    <a href="https://github.com/prjDevflow/prj_3dsm" target="_blank" rel="noopener" class="btn-site">
+                        Acessar Repositório
+                    </a>
                 </div>
             </div>
         </div>
 
+        <!-- MODAL ABP 4 -->
+        <div id="modal-extra-4" class="modal" aria-hidden="true">
+            <div class="modal-content">
+
+                <span class="close" onclick="closeModal('modal-extra-4')">&times;</span>
+
+                <h2>Smart Access (ABP 4)</h2>
+                <img src="./img/ABP4-fisico.jpeg" alt="Smart Access" />
+
+                <h3>Sobre o projeto</h3>
+
+                <p>
+                    O Smart Access é um sistema integrado de controle de acesso
+                    desenvolvido para edifícios comerciais, utilizando
+                    tecnologias de Internet das Coisas (IoT), aplicativo mobile
+                    e backend em nuvem. A solução permite autenticar usuários
+                    por meio de QR Code ou tags NFC, controlando a liberação de
+                    acesso de forma segura e registrando todas as tentativas.
+                </p>
+
+                <p>
+                    Neste projeto, atuei como Scrum Master, sendo responsável
+                    por acompanhar o desenvolvimento da equipe, organizar as
+                    Sprints, facilitar a comunicação e auxiliar na aplicação
+                    da metodologia Scrum. Também fui responsável por toda a
+                    parte de IoT, trabalhando na integração e programação do
+                    ESP32 com os componentes eletrônicos, incluindo leitor NFC,
+                    display, servo motor, LEDs e buzzer, além da comunicação
+                    com o backend por meio do protocolo MQTT.
+                </p>
+
+                <div class="chips">
+                    <span>Flutter</span>
+                    <span>Dart</span>
+                    <span>Node.js</span>
+                    <span>TypeScript</span>
+                    <span>PostgreSQL</span>
+                    <span>Docker</span>
+                    <span>MQTT</span>
+                    <span>ESP32</span>
+                    <span>IoT</span>
+
+                    <a href="https://github.com/heloisa-cardillo/ABP-4-Semestre-" target="_blank" rel="noopener"
+                        class="btn-site">
+                        Acessar Repositório
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- HABILIDADES -->
         <section id="habilidades" class="section">
             <div class="section-head">
                 <p class="eyebrow">Skills</p>
                 <h2>Habilidades</h2>
             </div>
+
             <div class="skills-grid">
+
                 <div class="skill-card">
                     <h3>Soft Skills :</h3>
-                    <p> Trabalho em equipe • Proatividade • Comunicação • Adaptação</p>
+                    <p>Trabalho em equipe • Proatividade • Comunicação • Adaptação</p>
                 </div>
+
                 <div class="skill-card">
-                    <h3>Idiomas : </h3>
+                    <h3>Idiomas :</h3>
                     <p>Português (Nativo) • Inglês (Intermediário)</p>
                 </div>
+
                 <div class="skill-card">
                     <h3>Front-end :</h3>
                     <div class="skill-icons">
                         <img src="./img/HTML icone.webp" alt="HTML">
                         <img src="./img/CSS icone.png" alt="CSS">
-                        <img src="./img/JS icone.webp" alt="JS">
-                        <img src="./img/TS icone.png" alt="TS">
+                        <img src="./img/JS icone.webp" alt="JavaScript">
+                        <img src="./img/TS icone.png" alt="TypeScript">
                         <img src="./img/React-icon.png" alt="React">
+                        <img src="./img/Flutter-icon.png" alt="React">
+                        <img src="./img/Dart-icon.png" alt="React">
                     </div>
                 </div>
+
                 <div class="skill-card">
                     <h3>Back-end :</h3>
                     <div class="skill-icons">
                         <img src="./img/node js icone.webp" alt="Node.js">
                     </div>
                 </div>
+
             </div>
         </section>
 
         <div class="divider"></div>
 
+        <!-- CONTATO -->
         <section id="contato" class="section">
             <div class="section-head">
                 <p class="eyebrow">Fale comigo</p>
@@ -362,18 +691,23 @@
             </div>
 
             <div class="grid" style="grid-template-columns: 1fr 360px; gap: 20px;">
+
                 <form id="contactForm" class="contact card" method="POST" novalidate>
+
                     <div class="grid2">
-                        <label for="nome">Nome
+                        <label for="nome">
+                            Nome
                             <input id="nome" name="nome" type="text" placeholder="Digite seu nome" required />
                         </label>
 
-                        <label for="email">Email
+                        <label for="email">
+                            Email
                             <input id="email" name="email" type="email" placeholder="Digite seu email" required />
                         </label>
                     </div>
 
-                    <label for="phone">Telefone (opcional)
+                    <label for="phone">
+                        Telefone (opcional)
                         <input id="phone" name="phone" type="tel" placeholder="(DDD) 9XXXX-XXXX" inputmode="tel" />
                     </label>
 
@@ -382,52 +716,56 @@
                         <input name="_hp" tabindex="-1" autocomplete="off">
                     </label>
 
-                    <label for="mensagem">Mensagem
+                    <label for="mensagem">
+                        Mensagem
                         <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..."
                             required></textarea>
                     </label>
 
                     <div style="display:flex;gap:12px;align-items:center;margin-top:6px;">
-                        <button id="submitBtn" type="submit" class="btn"
-                            style="width:auto;"><strong>Enviar</strong></button>
+                        <button id="submitBtn" type="submit" class="btn" style="width:auto;">
+                            <strong>Enviar</strong>
+                        </button>
+
                         <div id="formMessage" role="status" aria-live="polite"
-                            style="color:var(--muted);font-size:14px;"></div>
+                            style="color:var(--muted);font-size:14px;">
+                        </div>
                     </div>
+
                 </form>
 
                 <aside class="contact card" aria-label="Informações de contato"
                     style="display:flex;flex-direction:column;gap:12px;">
+
                     <div>
-                        <h3 style="margin:0;color:var(--primary);font-size:18px;">Fale pelo Instagram</h3>
+                        <h3 style="margin:0;color:var(--primary);font-size:18px;">
+                            Fale pelo Instagram
+                        </h3>
                     </div>
 
                     <div style="display:flex;gap:10px;align-items:center;">
-                        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg"
-                            alt="Instagram" width="42" height="42"
-                            style="opacity:.95;border-radius:8px;background:transparent;padding:6px;">
+                        <svg width="42" height="42" viewBox="0 0 24 24" aria-label="Instagram" role="img"
+                            fill="currentColor" style="opacity:.95;padding:6px">
+                            <path
+                                d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.25-3.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5Z" />
+                        </svg>
+
                         <div>
-                            <div id="displayInsta" style="font-weight:700">@matheussoldesi</div>
+                            <div id="displayInsta" style="font-weight:700">
+                                @matheussoldesi
+                            </div>
                         </div>
                     </div>
 
                     <a id="instaBtn" class="links-final" href="https://www.instagram.com/matheussoldesi/"
                         target="_blank" rel="noopener"
                         style="display:inline-flex;align-items:center;gap:10px;padding:10px 12px;width:100%;justify-content:center;">
+
                         <span class="btn" style="width:100%;display:inline-flex;justify-content:center;">
                             <strong>Abrir no Instagram</strong>
                         </span>
                     </a>
 
-
-                    <hr
-                        style="border:none;border-top:1px dashed color-mix(in oklab, var(--muted) 18%, transparent);opacity:.12;margin:8px 0;">
-
-                    <div style="font-size:13px;color:var(--muted);">
-                        <div><strong>Email:</strong>
-                            <a href="mailto:matheus.soldesi@gmail.com"
-                                style="color:var(--text);">matheus.soldesi@gmail.com</a>
-                        </div>
-                    </div>
                 </aside>
 
             </div>
@@ -435,6 +773,7 @@
 
         <div class="divider"></div>
 
+        <!-- LINKS -->
         <section class="section" aria-label="Links">
             <div class="section-head">
                 <p class="eyebrow">Redes</p>
@@ -442,36 +781,48 @@
             </div>
 
             <ul class="arrow-list">
-                <li><a href="https://github.com/Soldesi" target="_blank" rel="noopener">
+
+                <li>
+                    <a href="https://github.com/Soldesi" target="_blank" rel="noopener">
                         <span>Github</span>
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
                             <path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2"
                                 stroke-linecap="round" stroke-linejoin="round" />
                         </svg>
-                    </a></li>
-                <li><a href="https://www.linkedin.com/in/matheus-soldesi-790122372/" target="_blank" rel="noopener">
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.linkedin.com/in/matheus-soldesi-790122372/" target="_blank" rel="noopener">
                         <span>LinkedIn</span>
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
                             <path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="2"
                                 stroke-linecap="round" stroke-linejoin="round" />
                         </svg>
-                    </a></li>
-                <li><a href="./curriculo.pdf" download="Curriculo-Matheus-Soldesi.pdf">
+                    </a>
+                </li>
+
+                <li>
+                    <a href="./curriculo.pdf" download="Curriculo-Matheus-Soldesi.pdf">
                         <span>Baixar Currículo (PDF)</span>
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
                             <path d="M12 4V16M12 16L7 11M12 16L17 11M5 20H19" stroke="currentColor" stroke-width="2"
                                 stroke-linecap="round" stroke-linejoin="round" />
                         </svg>
-                    </a></li>
+                    </a>
+                </li>
+
             </ul>
         </section>
 
     </main>
 
+    <!-- RODAPÉ -->
     <footer class="footer">
         <div class="footer-inner">
-            <p>© <span id="ano"></span> Matheus da Cunha Soldesi — Desenvolvedor Front-End. Todos os direitos
-                reservados.
+            <p>
+                © <span id="ano"></span> Matheus da Cunha Soldesi —
+                Desenvolvedor Front-End. Todos os direitos reservados.
             </p>
         </div>
     </footer>
@@ -481,6 +832,7 @@
     </script>
 
     <script src="script.js"></script>
+
 </body>
 
 </html>

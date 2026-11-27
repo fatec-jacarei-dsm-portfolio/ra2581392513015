@@ -945,6 +945,84 @@ label {
     margin: 0 auto;
 }
 
+/* Categorias dos projetos */
+.project-category {
+    display: block;
+    width: 100%;
+    max-width: var(--content-w);
+    margin: 30px auto 16px !important;
+    padding: 0;
+    text-align: left;
+    color: var(--primary);
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+}
+
+.education-list {
+    max-width: var(--content-w);
+    margin: 0 auto;
+    border-top: 2px solid var(--border);
+}
+
+.education-item {
+    padding: 20px 4px;
+    border-bottom: 2px solid var(--border);
+}
+
+.education-item h3 {
+    margin-bottom: 8px;
+}
+
+.education-item .institution {
+    margin-bottom: 6px;
+}
+
+.education-period {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+/* Espaçamento entre categorias */
+.project-category+.projects-grid {
+    margin-top: 0;
+}
+
+/* Botão ver mais */
+.projects-actions {
+    width: 100%;
+    max-width: var(--content-w);
+    margin: 28px auto 0;
+    display: flex;
+    justify-content: center;
+}
+
+#loadMoreProjects {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* Projetos escondidos */
+.hidden-project {
+    display: none !important;
+}
+
+/* Animação ao revelar */
+.project.reveal {
+    animation: fadeUp 360ms ease both;
+}
+
+@media (max-width: 600px) {
+    .project-category {
+        font-size: 16px;
+        margin-top: 24px !important;
+    }
+
+    .projects-actions {
+        padding: 0 10px;
+    }
+}
+
 /* Responsive */
 @media (max-width: 980px) {
     .links {
